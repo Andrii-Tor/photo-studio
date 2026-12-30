@@ -53,7 +53,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     transition: color 0.2s ease;
 }
 .header-contacts a:hover {
-    color: #0ea5e9;
+    color: #0369a1;
 }
 
 .header-logo img { height: 45px; width: auto; display: block; }
@@ -64,7 +64,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 .header-nav { background: #fafafa; padding: 0; width: 100%; border-bottom: 1px solid #eaeaea; position: sticky; top: 0; z-index: 10000; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
 .nav-list { display: flex; justify-content: center; list-style: none; gap: 30px; margin: 0 auto; padding: 0 20px; max-width: 1400px; }
 .nav-list > li > a { display: block; padding: 18px 0; text-decoration: none; color: #444; font-weight: 600; font-size: 14px; text-transform: uppercase; transition: color 0.3s; }
-.nav-list > li > a:hover { color: #0ea5e9; }
+.nav-list > li > a:hover { color: #0369a1; }
 
 .dropdown { position: relative; }
 .dropdown-content { 
@@ -97,8 +97,8 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     text-align: left; 
     white-space: nowrap;
 }
-.dropdown-content li a:hover { background-color: #f8fafc; color: #0ea5e9; padding-left: 25px; }
-.badge-closed { font-size: 10px; background: #e74c3c; color: #fff; padding: 2px 6px; border-radius: 10px; margin-left: 6px; font-weight: 700; }
+.dropdown-content li a:hover { background-color: #f8fafc; color: #0369a1; padding-left: 25px; }
+.badge-closed { font-size: 10px; background: #c0392b; color: #fff; padding: 2px 6px; border-radius: 10px; margin-left: 6px; font-weight: 700; }
 .disabled-room { opacity: 0.6; cursor: not-allowed; }
 
 .sld-sec { max-width: 1200px; margin: 30px auto 20px; padding: 0 20px; width: 100%; }
@@ -258,8 +258,8 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     border-color: #0ea5e9; 
 }
 .contact-card h3 { font-size: 18px; color: #1a252f; margin-bottom: 5px; }
-.contact-card p { font-size: 13px; color: #888; margin-bottom: 15px; }
-.contact-link { font-size: 15px; font-weight: 700; color: #0ea5e9; text-decoration: none; }
+.contact-card p { font-size: 13px; color: #64748b; margin-bottom: 15px; }
+.contact-link { font-size: 15px; font-weight: 700; color: #0369a1; text-decoration: none; }
 
 .halls-catalog-sec {
     max-width: 1100px;
@@ -285,7 +285,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     gap: 10px;
 }
 .hall-cat-header h3 { font-size: 24px; color: #1a252f; }
-.hall-cat-price { font-size: 18px; font-weight: 700; color: #0ea5e9; }
+.hall-cat-price { font-size: 18px; font-weight: 700; color: #0369a1; }
 
 .room-page-container { 
     max-width: 1200px; 
@@ -297,7 +297,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 .breadcrumbs-box {
     margin: 10px 0 8px 0;
     font-size: 13px;
-    color: #888;
+    color: #64748b;
     text-align: left;
     display: flex;
     align-items: center;
@@ -309,7 +309,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     transition: color 0.2s ease;
 }
 .breadcrumbs-box a:hover {
-    color: #0ea5e9;
+    color: #0369a1;
 }
 .breadcrumbs-box .sep {
     color: #cbd5e1;
@@ -353,7 +353,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 .room-pricing-header h3, .room-pricing-header h2 { font-size: 20px; color: #2c3e50; }
 .room-price-badge { 
     background: #f0fdf4; 
-    color: #16a34a; 
+    color: #15803d; 
     border: 1px solid #bbf7d0; 
     padding: 8px 16px; 
     border-radius: 30px; 
@@ -460,7 +460,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 .location-info { padding: 35px; display: flex; flex-direction: column; justify-content: center; }
 .location-info h3 { font-size: 22px; color: #1a252f; margin-bottom: 15px; }
 .loc-address { font-size: 18px; font-weight: 700; color: #2c3e50; margin-bottom: 5px; }
-.loc-place { font-size: 15px; color: #0ea5e9; font-weight: 600; margin-bottom: 25px; }
+.loc-place { font-size: 15px; color: #0369a1; font-weight: 600; margin-bottom: 25px; }
 .tip-item { font-size: 14px; color: #555; line-height: 1.5; background: #f8fafc; padding: 12px 15px; border-radius: 8px; border-left: 4px solid #0ea5e9; margin-top: 10px; }
 .location-map iframe { width: 100%; height: 100%; min-height: 350px; border: none; }
 
@@ -594,7 +594,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 .booking-perk-item strong { color: #ffffff; }
 .booking-info-footer {
     font-size: 12px;
-    color: #64748b;
+    color: #94a3b8;
     margin-top: 25px;
     line-height: 1.5;
     border-top: 1px solid rgba(255,255,255,0.1);
@@ -649,7 +649,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 }
 .booking-form-pane .txt { min-height: 95px; resize: vertical; }
 .btn-submit-premium {
-    background: #0ea5e9;
+    background: #0369a1;
     color: #ffffff;
     padding: 15px;
     font-size: 15px;
@@ -662,13 +662,13 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     margin-top: 5px;
 }
 .btn-submit-premium:hover {
-    background: #0284c7;
+    background: #075985;
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(14, 165, 233, 0.25);
+    box-shadow: 0 6px 18px rgba(3, 105, 161, 0.25);
 }
 .form-policy-note {
     font-size: 12px;
-    color: #94a3b8;
+    color: #64748b;
     text-align: center;
     margin-top: 12px;
     line-height: 1.4;
@@ -698,7 +698,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
 .faq-item { background: #ffffff; border: 1px solid #eaeaea; border-radius: 10px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.03); transition: 0.3s; }
 .faq-item summary { padding: 18px 20px; font-weight: 600; font-size: 16px; color: #1a252f; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; user-select: none; }
 .faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary::after { content: '＋'; font-size: 18px; color: #0ea5e9; font-weight: 700; }
+.faq-item summary::after { content: '＋'; font-size: 18px; color: #0369a1; font-weight: 700; }
 .faq-item[open] summary::after { content: '-'; }
 .faq-body { padding: 0 20px 20px; color: #555; font-size: 14px; line-height: 1.6; border-top: 1px solid #f8f8f8; }
 .faq-body p { margin-top: 10px; }
@@ -794,7 +794,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     border: none; 
     font-size: 26px; 
     line-height: 1; 
-    color: #888; 
+    color: #64748b;
     cursor: pointer; 
     padding: 0 5px; 
 }
@@ -961,7 +961,7 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
         font-weight: 500 !important;
     }
     .dropdown-content.mobile-modal-moved li a.active-room-link {
-        color: #0ea5e9 !important;
+        color: #0369a1 !important;
         font-weight: 700 !important;
         background-color: #f0f9ff !important;
     }

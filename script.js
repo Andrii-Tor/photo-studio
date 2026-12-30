@@ -334,34 +334,35 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.auto-gallery').forEach(gallery => {
-        const folder = gallery.dataset.folder;
-        const start = parseInt(gallery.dataset.start, 10) || 1;
-        const maxCheck = start + 100;
-        let missedInRow = 0;
+    const galleries = document.querySelectorAll('.auto-gallery');
+    if (!galleries.length) return;
 
-        function tryLoadImage(currentIdx) {
-            if (currentIdx > maxCheck || missedInRow > 3) return;
+    fetch('gallery-manifest.json')
+        .then(res => {
+            if (!res.ok) throw new Error('Manifest not found');
+            return res.json();
+        })
+        .then(manifest => {
+            const pageLabel = document.title.replace(/Фотостудія WAVE\s*-\s*/i, '').trim() || 'Фотостудія WAVE';
+            galleries.forEach(gallery => {
+                const folder = gallery.dataset.folder;
+                const files = manifest[folder] || [];
+                const fragment = document.createDocumentFragment();
 
-            const img = new Image();
-            const src = `${folder}/${currentIdx}.jpg`;
+                files.forEach((fileName, idx) => {
+                    const img = document.createElement('img');
+                    img.src = `${folder}/${fileName}`;
+                    img.alt = `${pageLabel} — фото ${idx + 1}`;
+                    img.className = 'gallery-photo';
+                    img.loading = 'lazy';
+                    img.decoding = 'async';
+                    fragment.appendChild(img);
+                });
 
-            img.onload = () => {
-                missedInRow = 0;
-                img.alt = `Фото ${currentIdx}`;
-                img.className = 'gallery-photo';
-                gallery.appendChild(img);
-                tryLoadImage(currentIdx + 1);
-            };
-
-            img.onerror = () => {
-                missedInRow++;
-                tryLoadImage(currentIdx + 1);
-            };
-
-            img.src = src;
-        }
-
-        tryLoadImage(start);
-    });
+                gallery.appendChild(fragment);
+            });
+        })
+        .catch(err => {
+            console.warn('Не вдалося завантажити gallery-manifest.json:', err);
+        });
 });

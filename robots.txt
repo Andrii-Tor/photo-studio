@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: Замініть YOUR-DOMAIN.COM на ваш реальний домен або URL GitHub Pages
-Sitemap: https://YOUR-DOMAIN.COM/sitemap.xml
+Sitemap: https://andrii-tor.github.io/photo-studio/sitemap.xml

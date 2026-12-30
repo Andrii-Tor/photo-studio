@@ -1,0 +1,111 @@
+{
+    "dress-accessories":  [
+                              "1.jpg",
+                              "2.jpg",
+                              "3.jpg"
+                          ],
+    "dress-casual":  [
+                         "1.jpg",
+                         "2.jpg",
+                         "3.jpg"
+                     ],
+    "dress-dresses":  [
+
+                      ],
+    "dress-pregnancy":  [
+
+                        ],
+    "dress-props":  [
+                        "1.jpg",
+                        "2.jpg",
+                        "3.jpg"
+                    ],
+    "dress-ready":  [
+                        "1.jpg",
+                        "2.jpg",
+                        "3.jpg"
+                    ],
+    "dress-suits":  [
+                        "1.jpg",
+                        "2.jpg",
+                        "3.jpg"
+                    ],
+    "hall-air":  [
+                     "1.jpg",
+                     "3.jpg",
+                     "4.jpg",
+                     "7.jpg",
+                     "8.jpg",
+                     "9.jpg"
+                 ],
+    "hall-pool":  [
+                      "1.jpg",
+                      "2.jpg",
+                      "3.jpg"
+                  ],
+    "hall-stone":  [
+                       "1.jpg",
+                       "2.jpg",
+                       "3.jpg"
+                   ],
+    "photo-all-inclusive":  [
+                                "1.jpg",
+                                "2.jpg",
+                                "3.jpg"
+                            ],
+    "photo-birthday":  [
+                           "1.jpg",
+                           "2.jpg",
+                           "3.jpg"
+                       ],
+    "photo-content":  [
+                          "1.jpg",
+                          "2.jpg",
+                          "3.jpg"
+                      ],
+    "photo-days":  [
+                       "1.jpg",
+                       "2.jpg",
+                       "3.jpg"
+                   ],
+    "photo-family":  [
+                         "1.jpg",
+                         "2.jpg",
+                         "3.jpg"
+                     ],
+    "photo-kids":  [
+                       "1.jpg",
+                       "2.jpg",
+                       "3.jpg"
+                   ],
+    "photo-lovestory":  [
+                            "1.jpg",
+                            "2.jpg",
+                            "3.jpg"
+                        ],
+    "photo-portrait":  [
+                           "1.jpg",
+                           "2.jpg",
+                           "3.jpg"
+                       ],
+    "photo-pregnancy":  [
+                            "1.jpg",
+                            "2.jpg",
+                            "3.jpg"
+                        ],
+    "photo-product":  [
+                          "1.jpg",
+                          "2.jpg",
+                          "3.jpg"
+                      ],
+    "service-makeup":  [
+                           "1.jpg",
+                           "2.jpg",
+                           "3.jpg"
+                       ],
+    "service-photobooks":  [
+                               "1.jpg",
+                               "2.jpg",
+                               "3.jpg"
+                           ]
+}
