@@ -26,8 +26,10 @@ function closeMobileMenu() {
 
 overlay.addEventListener('click', closeMobileMenu);
 
+const MOBILE_BREAKPOINT = 850;
+
 window.toggleMobileDrop = function(e) {
-    if (window.innerWidth <= 800) {
+    if (window.innerWidth <= MOBILE_BREAKPOINT) {
         e.preventDefault();
         e.stopPropagation();
         
@@ -151,20 +153,25 @@ function updateCalendarView() {
     if (!cal) return;
 
     const baseUrl = "https://calendar.google.com/calendar/embed?src=studiophotowave%40gmail.com&ctz=Europe%2FKiev";
+    const currentSrc = cal.getAttribute('src') || "";
     
-    if (window.innerWidth < 800) {
-        if (!cal.src.includes("mode=AGENDA")) {
+    if (window.innerWidth <= MOBILE_BREAKPOINT) {
+        if (!currentSrc.includes("mode=AGENDA")) {
             cal.src = baseUrl + "&mode=AGENDA&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"; 
         }
     } else {
-        if (cal.src.includes("mode=AGENDA") || cal.src === "") {
+        if (currentSrc.includes("mode=AGENDA") || currentSrc === "") {
             cal.src = baseUrl;
         }
     }
 }
 
+let resizeTimer;
 document.addEventListener("DOMContentLoaded", updateCalendarView);
-window.addEventListener("resize", updateCalendarView);
+window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(updateCalendarView, 150);
+});
 
 document.addEventListener("DOMContentLoaded", function() {
     const lbModal = document.createElement('div');
@@ -240,13 +247,35 @@ document.addEventListener("DOMContentLoaded", function() {
     bookingForm.addEventListener('submit', function(e) {
         e.preventDefault();
 
+        const honeypot = document.getElementById('website');
+        if (honeypot && honeypot.value.trim() !== '') {
+            bookingForm.reset();
+            return;
+        }
+
+        const name = document.getElementById('clientName').value.trim();
+        let phone = document.getElementById('clientPhone').value.trim();
+        const comment = document.getElementById('clientComment').value.trim();
+
+        if (name.length < 2 || name.length > 80) {
+            alert('Будь ласка, введіть коректне ім\'я (від 2 до 80 символів).');
+            return;
+        }
+
+        const phoneDigits = phone.replace(/\D/g, '');
+        if (phoneDigits.length < 9 || phoneDigits.length > 15) {
+            alert('Будь ласка, введіть коректний номер телефону.');
+            return;
+        }
+
+        if (comment.length < 3 || comment.length > 1000) {
+            alert('Будь ласка, опишіть деталі зйомки (від 3 до 1000 символів).');
+            return;
+        }
+
         const submitBtn = this.querySelector('button[type="submit"]');
         submitBtn.disabled = true;
         submitBtn.textContent = 'Відправка...';
-
-        const name = document.getElementById('clientName').value;
-        let phone = document.getElementById('clientPhone').value;
-        const comment = document.getElementById('clientComment').value;
 
         const pageSource = document.title.replace(/Фотостудія WAVE\s*-\s*/i, ''); 
         const finalComment = `${comment}\n\n📌 Джерело: ${pageSource}`;

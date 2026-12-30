@@ -607,6 +607,15 @@ a, button, .dropbtn { -webkit-tap-highlight-color: transparent; outline: none !i
     width: 100%;
 }
 .mobile-form-title { display: none; }
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+}
 .booking-form-pane .form-group {
     display: flex;
     flex-direction: column;
